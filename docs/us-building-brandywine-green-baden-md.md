@@ -1,0 +1,13 @@
+# Brandywine Green Apartments, Baden, MD: Rent & Availability
+
+> Brandywine Green is at 15135 Mattawoman Drive, Baden, MD 20613. Rent runs from $1,867 to $2,502 a month across 7 listed units.
+
+## Key findings
+
+1. Brandywine Green is at 15135 Mattawoman Drive, Baden, MD 20613. Rent runs from $1,867 to $2,502 a month across 7 listed units.
+2. Where is Brandywine Green? 15135 Mattawoman Drive, Baden, MD 20613.
+3. How much is rent at Brandywine Green? 1 bed: from $1,867; 2 beds: from $2,428.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/building/brandywine-green-baden-md](https://www.aptologia.com/us/building/brandywine-green-baden-md)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
